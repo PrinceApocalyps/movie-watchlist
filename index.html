@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Watchlist</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+  <script src="scripts/script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <h1 id="app-title">My Watchlist</h1>
+    <p id="movie-count">0 movies</p>
+  </header>
+
+  <main class="main">
+    <span >
+      <form id="movie-form" class="side-view hidden">
+        <span class="cls-btn"></span>
+        <input class="input"
+          type="text"
+          id="title-input"
+          placeholder="Movie title..."
+          required
+        />
+        <input class="input"
+          type="text"
+          id="genre-input"
+          placeholder="Genre (e.g. Action, Comedy...)"
+        />
+        <button type="submit" id="add-btn">Add</button>
+      </form>
+    </span>
+
+      <div id="filter-bar" class="">
+      <button class="view-btns filter-btn active-filter" id="filter-all">All</button>
+      <button class="view-btns filter-btn" id="filter-unwatched">Unwatched</button>
+      <button class="view-btns filter-btn" id="filter-watched">Watched</button>
+      <button id="clear-watched-btn" class="view-btns">Clear Watched</button>
+    </div>
+
+    <button id="show-form">
+      Add Movie
+    </button>
+    
+  </main>
+  <section class="movie-display">
+    <ul id="movie-list"></ul>
+  </section>
+
+  
+</body>
+</html>
